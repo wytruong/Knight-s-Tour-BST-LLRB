@@ -1,9 +1,7 @@
 
----
 
 ## 2. README for Knight’s Tour + BST/LLRB (Lab 6)
 
-Repo name idea: `knights-tour-llrb` or `knightstour-ai`.
 
 ```markdown
 # Knight’s Tour Solver with BST and LLRB Trees
